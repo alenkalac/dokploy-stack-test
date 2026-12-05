@@ -16,6 +16,6 @@ WORKDIR /app
 COPY --from=build /app/target/hello-java.jar app.jar
 
 ENV PORT=8080
-EXPOSE 8080
+EXPOSE 8181
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
