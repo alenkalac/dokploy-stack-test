@@ -3,7 +3,7 @@ services:
     build: .
     image: hello-java:latest
     ports:
-      - "8080:8080"
+      - "8181:8080"
     environment:
       PORT: "8080"
       DB_URL: "jdbc:mariadb://db:3306/hello"
